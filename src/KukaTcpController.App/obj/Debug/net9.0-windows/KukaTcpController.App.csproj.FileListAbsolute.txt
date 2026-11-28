@@ -1,0 +1,16 @@
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\bin\Debug\net9.0-windows\KukaTcpController.App.exe
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\bin\Debug\net9.0-windows\KukaTcpController.App.deps.json
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\bin\Debug\net9.0-windows\KukaTcpController.App.runtimeconfig.json
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\bin\Debug\net9.0-windows\KukaTcpController.App.dll
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\bin\Debug\net9.0-windows\KukaTcpController.App.pdb
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.AssemblyInfoInputs.cache
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.AssemblyInfo.cs
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.csproj.CoreCompileInputs.cache
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.dll
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\refint\KukaTcpController.App.dll
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.pdb
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.genruntimeconfig.cache
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\ref\KukaTcpController.App.dll
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.csproj.GenerateResource.cache
+C:\Users\A10815\source\repos\KukaTcpController\src\KukaTcpController.App\obj\Debug\net9.0-windows\KukaTcpController.App.Form1.resources
