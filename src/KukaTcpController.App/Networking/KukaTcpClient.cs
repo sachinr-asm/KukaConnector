@@ -102,10 +102,13 @@ namespace KukaTcpController.App.Networking
                     while ((newlineIndex = chunk.IndexOf('\n')) >= 0)
                     {
                         string line = chunk.Substring(0, newlineIndex).TrimEnd('\r');
-                        if (line.Length > 0)
-                            DataReceived?.Invoke(this, line);
+                            if (line.Length > 0)
+                            {
+                                string decodedLine = TryFromHex(line, out string decoded) ? decoded : line;
+                                DataReceived?.Invoke(this, decodedLine);
+                            }
 
-                        chunk = chunk.Substring(newlineIndex + 1);
+                            chunk = chunk.Substring(newlineIndex + 1);
                     }
 
                     textBuffer.Clear();
