@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KukaTcpController.App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef141912e906a8ee8b560e2d1cf1268509878cff")]
 [assembly: System.Reflection.AssemblyProductAttribute("KukaTcpController.App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KukaTcpController.App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
